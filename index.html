@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function myfunction(){
+            document.getElementById('demo5')
+        }
+    </script>
+</head>
+<body>
+    <h2>Changing HTML content by a script IN Head</h2>
+    <p id="demo5"> This is a Paragraph!</p>
+    <button type="button" onclick="document.getElementById('demo5').innerHTML=('Paragraph Changed')">Click here!</button>
+    <h2> My First Javascript</h2>
+    <button type="button"
+    onclick="document.getElementById('demo1').innerHTML= Date()">
+    Click me!</button>
+<p id="demo1"></p>
+<br>
+<h2>Changing content With Javascript</h2>
+<p id="demo1">I Will Be Changed When You Click on the Button</p>
+<button type="button" 
+onclick="document.getElementById('demo1').innerHTML = ('Hello World!')">Click Me!</button>
+<h2>Changing Attribute Value of an HTML</h2>
+<img id="myimg" src="Images/FirstImage.JPG" alt="bb1" width="150px" height="150px">
+<br>
+<button type="button" onclick="document.getElementById('myimg').src='Images/Secondimage.JPG'">
+Turn on</button>
+
+<h2>This is Changing the Style of an HTML element</h2>
+<p id="demo2">The style of text will change be changed onclick</p>
+<button type="button"
+onclick="document.getElementById('demo2').style.color='Blue'">Click Me!!!</button>
+<hr>
+<h2>Hiding HTML Elements</h2>
+<p id="demo3"> This Text Will be Hidden Onclick</p>
+<button type="button"
+onclick="document.getElementById('demo3').style.display='none'">Click Me!!</button> 
+<h2>Displaying HTML Elements</h2>
+<button type="button"
+onclick="document.getElementById('demo3').style.display='block'">Click Me!!</button>
+<h2>I Am Learning Javascript</h2>
+<p id="demo4"></p>
+<script>
+    document.getElementById('demo4').innerHTML= 'We are Enjoying Javascript'
+</script>
+<script>
+    function Changecolor(){
+        document.getElementById('demo6').style.color='rgb(225,22,00)'
+    }
+</script>
+<h2>Changing The color of text in a paragraph</h2>
+<p id="demo6">The color of this paragraph will be changed</p>
+<button type="button" onclick="Changecolor()">Click to Change the color</button>
+
+</body>
+</html>
+
+
+
+<h2 style="color: rgb(62, 178, 178);">This is an inline style</h2>
